@@ -107,7 +107,7 @@ You’ll **see:**
 - Status updates appear instantly in GUI
 
 ## 🎯 System Components & Interface
-![photo_2_2025-06-23_06-01-10.jpg](photo_2_2025-06-23_06-01-10.jpg)
+![photo_2_2025-06-23_06-01-10.jpg](Circuit.jpg)
 
 ![Motion_Sensor_On.png](Motion_Sensor_On.png)
 
