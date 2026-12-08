@@ -1,0 +1,5 @@
+# Face-recognition dependencies; dlib may need a native build toolchain.
+face-recognition
+imutils
+numpy
+opencv-python
