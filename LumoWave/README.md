@@ -37,6 +37,7 @@ A clean **Tkinter GUI** lets you set brightness with a slider and apply a **temp
   
   ![Triac.jpg](Triac.jpg)
   - Zero-cross detection circuit feeding Pi ZERO_CROSS_PIN
+    
   ![Graph.jpg](Graph.jpg)
   - Proper isolation and protection components
 - Mains-rated components (heatsink, fuses, etc.)
