@@ -103,5 +103,5 @@ ClimaTrack shows:
 - 24-hour trend graph
 
 ## 🎯 System Components & Interface
-![Weather Dashboard.png](Weather%20Dashboard.png)
+![Weather Dashboard.png](Weather_Dashboard.png)
 ---
