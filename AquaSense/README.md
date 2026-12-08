@@ -75,7 +75,7 @@ pip install gpiozero
 
 2. 7-Segment Display Output
    - Segment **LEDs** _(A–G)_ are controlled through lists such as `s0, s1, … s9,` with `play()` activating a digit on the display.
-   ![7 segment display.png](7%20segment%20display.png)
+   ![7 segment display.png](7_segment_display.png)
 
 ---
 ## ▶️ Running AquaSense
