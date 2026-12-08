@@ -1,0 +1,9 @@
+# Desktop dependencies for ClimaTrack
+folium
+geocoder
+gTTS
+matplotlib
+requests
+
+# Hardware-free GUI projects
+Pillow

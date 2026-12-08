@@ -1,0 +1,10 @@
+.env
+**/.env
+**/config.json
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+**/dataset/
+**/encodings.pickle
